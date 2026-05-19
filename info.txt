@@ -1,0 +1,7 @@
+vApp name: PaxShop
+Bundle: paxsport.retail.paxshop
+
+Alias: key0
+
+Keystore password: #186P@x1556#Sh0p519/#265
+Key password: #186P@x1556#Sh0p519/#265

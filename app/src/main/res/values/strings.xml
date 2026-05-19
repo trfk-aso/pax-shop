@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">PaxShop</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Gear Up for Adventure</string>
+    <string name="onboarding_desc_1">Discover premium sports equipment, outdoor gear, and accessories for every athlete and adventurer.</string>
+    <string name="onboarding_title_2">Fish, Camp &amp; Explore</string>
+    <string name="onboarding_desc_2">Everything you need for fishing trips, camping expeditions, and water adventures — in one place.</string>
+    <string name="onboarding_title_3">Ride &amp; Conquer</string>
+    <string name="onboarding_desc_3">Top-of-the-range bicycles, boats, and trail gear to fuel your next outdoor conquest.</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_skip">Skip</string>
+
+    <!-- Home -->
+    <string name="home_search_hint">Search sports gear…</string>
+    <string name="home_featured">Featured</string>
+    <string name="home_all_categories">All</string>
+
+    <!-- Categories -->
+    <string name="category_sports">Sports Goods</string>
+    <string name="category_fishing">Fishing Gear</string>
+    <string name="category_camping">Camping</string>
+    <string name="category_boats">Boats</string>
+    <string name="category_bicycles">Bicycles</string>
+
+    <!-- Product -->
+    <string name="product_add_to_cart">Add to Cart</string>
+
+    <!-- Cart -->
+    <string name="cart_title">Your Basket</string>
+    <string name="cart_empty">Your basket is empty</string>
+    <string name="cart_checkout">Proceed to Checkout</string>
+
+    <!-- Checkout -->
+    <string name="checkout_title">Checkout</string>
+    <string name="checkout_place_order">Place Order</string>
+    <string name="checkout_success_title">Order Placed!</string>
+
+    <!-- Orders -->
+    <string name="orders_title">My Orders</string>
+    <string name="orders_empty">No orders yet</string>
+    <string name="orders_status_completed">Completed</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_company_name">PAXSPORT LTD</string>
+    <string name="settings_support">Customer Support</string>
+    <string name="customer_support_link">http://paxxspoort.uk</string>
+
+    <!-- Top Bar -->
+    <string name="top_bar_home_title">PaxShop</string>
+    <string name="top_bar_product_details_title">Product Details</string>
+    <string name="top_bar_cart_title">Your Basket</string>
+    <string name="top_bar_checkout_title">Checkout</string>
+    <string name="top_bar_orders_title">My Orders</string>
+    <string name="top_bar_settings_title">Settings</string>
+
+    <string name="bottom_bar_nav_item_home_title">Home</string>
+    <string name="bottom_bar_nav_item_cart_title">Cart</string>
+    <string name="bottom_bar_nav_item_orders_title">Orders</string>
+    <string name="bottom_bar_nav_item_settings_title">Settings</string>
+</resources>
